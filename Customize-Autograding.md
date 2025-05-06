@@ -154,6 +154,7 @@ Several of these overlap with the unit testing settings, so I'm not going to not
 | loose-trim | Trims whitespace off both sides of any lines. There is also `loose-ltrim` and `loose-rtrim` options if you only want to trim whitespace from one side |
 | loose-ignore-blank-lines | Whether you want blank lines to matter in the comparison. |
 | loose-squash-spaces | If true any cases of more than one space will be compressed down to one before comparison. |
+| filename | (Optional) If you include a filename that file with the input contents will be added to the folder before tests are run. If there is already a file with the same name it will be overwritten. This allows you to have students read from files instead of using `stdin`. The [NodeJS template](https://github.com/KatyISD/template-nodejs/blob/main/.github/workflows/classroom.yml) uses this. | 
 | output-format | Just ignore this. It's not used anymore. |
 
 ##### Reporting
