@@ -113,3 +113,31 @@ All of the following will be indented 2 spaces under the `steps:` element.
 | timeout | Number of minutes before the code is considered a fail. If you need more accurate timing you can use the @timeout attribute on your unit test methods. |
 | max-score | Max number of points for this individual test | 
 | partial-credit | (Optional) Whether you want to give partial credit. Defaults to true. |
+
+**Output Matching**
+
+```yaml
+- name: Test - Output
+  id: output-test-example
+  uses: compscirocks/autograding-io-grader@main
+  with:
+    test-name: Test - Output
+    setup-command: javac ClassToRun.java
+    command: java ClassToRun
+    input: |-
+      1
+      2
+      3
+    expected-output: |-
+      1
+      2
+      3
+    comparison-method: loose
+    loose-trim: true
+    loose-ignore-blank-lines: true
+    loose-squash-spaces: true
+    output-format: text
+    timeout: 2
+    max-score: 50 
+```
+
