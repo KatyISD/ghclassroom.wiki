@@ -31,3 +31,31 @@ This repository has a `master` branch. A bug was discovered and was fixed in a b
 * Automated testing
   * Output matching and unit tests
   * Multiple tests
+
+### Snags
+
+**Everybody needs a GitHub account**
+
+Have students use their phones on data or create accounts at home. GH tends to shut down connections if too many people register from the same IP at the same time.
+
+**District GitHub blocks**
+
+Students in any of the computer science courses are automatically added to a whitelist that is allowed to use GitHub from school networks. All other students are blocked. 
+
+Teachers are not blocked.
+
+Everybody is used when using their own device on the public Wi-Fi.
+
+**No student groups**
+
+What I do is add a suffix to student names like `- p2` for second period so I can filter just that class.
+
+**Students and test cases**
+
+Unit test files are usually part of the repository so students will be able to see them. You can add files to the repository later and it will regrade if that's an issue.
+
+Students can also edit any files in the repository, including test files. There is a way to flag them as protected so you'll know when it happens. 
+
+**Doesn't link to Canvas**
+
+Haven't figured a way around this yet. 
