@@ -14,7 +14,7 @@ Timeout is how long a container will stay running before it goes to sleep. A sle
 
 Retention is how many days the container will stay asleep before it's reclaimed. When it's reclaimed the student's code goes away unless they've committed it back to their repository. Students get 20 GB a month storage. With multiple containers online at the same time it's possible to go over this limit. We did in KVS until we switched from the default container which is about 2gb to a [very light container](https://github.com/KatyISD/codespaces-java) that's about 500 megs. 
 
-Students can also [view their Codespaces](https://github.com/codespaces) online and remove the one's they're finished with. Or, let the retention periods expire and GitHub will take care of it for them. 
+Students can also [view their Codespaces](https://github.com/codespaces) online and remove the one's they're finished with. Or, let the retention periods expire and GitHub will take care of it for them. If a Codespace is deleted students can reopen them from their repository. 
 
 > [!CAUTION]
 > Code isn't 100% safe until it's committed and pushed back to their repository. If the code is only in a Codespace and that Codespace gets reclaimed the student will lose their code. 
