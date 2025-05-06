@@ -96,3 +96,12 @@ graph TB
     course --> s2
     course --> s3
 ```
+
+**Why this matters**
+
+Bob found a bug in the lab. Maybe it's a typo in the instructions. Maybe it's an issue with the unit test file. Hah, like that ever happens 🤣 If you fix the issue in `starter-01-hello-world` nobody in the class will ever get the updated version.
+
+If you fix it in `kvs-cs-apa-2024-2025-01-hello-world-starter-01-hello-world` then any student that hasn't accepted the assignment yet will get the updated version. Anyone that's already accepted it will also get a notification in their repository that they can pull the update, or you can do it for them. I have found that pulling updates isn't always as neat and clean as it should be though. 
+
+> [!NOTE]
+> If your update to an existing student repo includes changes to protected files they'll be flagged even if it's you doing the update.
