@@ -75,7 +75,7 @@ The next two lines tell what type of machine to run on an tell it not to run if 
 
 There need to be at least 3 steps for this to work. The first checks out the code, any tests are run, and then the test results are reported. There may be more than 3 if you're running multiple tests. The template has 2 tests, so there are 4 steps.
 
-**Checkout**
+##### Checkout
 
 ```yaml
    steps:
@@ -87,7 +87,7 @@ The first step just checks out the repository to a working folder on the contain
 
 All of the following will be indented 2 spaces under the `steps:` element.
 
-**Unit Test**
+##### Unit Test
 
 ```yaml
 - name: Test- Unit Test
@@ -114,7 +114,7 @@ All of the following will be indented 2 spaces under the `steps:` element.
 | max-score | Max number of points for this individual test | 
 | partial-credit | (Optional) Whether you want to give partial credit. Defaults to true. |
 
-**Output Matching**
+##### Output Matching
 
 ```yaml
 - name: Test - Output
@@ -141,3 +141,17 @@ All of the following will be indented 2 spaces under the `steps:` element.
     max-score: 50 
 ```
 
+Several of these overlap with the unit testing settings, so I'm not going to note them here.
+
+| Field | |
+| --- | --- |
+| uses | `compscirocks/autograding-io-grader@main` |
+| setup-command | (Optional) Command to run before the test is executed. You'll usually use this to build the Java files or pull any dependencies. |
+| command | The command to run the submitted code |
+| input | Input provided to the program when it runs. This is always put into `stdin` and optionall into a file (see filename option below). This example has 3 lines of input, all tabbed 2 spaces below the `input` heading. Note the `|-`. That tells YAML that the next lines are part of the same option. |
+| output | Expected output. Same notes with multiline. |
+| comparison-method | Can be `loose`, `exact`, `includes` or `regex`. The settings below that start with `loose-` only apply if this is set to `loose`. |
+| loose-trim | Trims whitespace off both sides of any lines. There is also `loose-ltrim` and `loose-rtrim` options if you only want to trim whitespace from one side |
+| loose-ignore-blank-lines | Whether you want blank lines to matter in the comparison. |
+| loose-squash-spaces | If true any cases of more than one space will be compressed down to one before comparison. |
+| output-format | Just ignore this. It's not used anymore. |
