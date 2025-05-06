@@ -1,5 +1,1 @@
-### Menu
-
-* [Introduction](https://github.com/KatyISD/ghclassroom/wiki)
-* [Setting up accounts](https://github.com/KatyISD/ghclassroom/wiki/Setting-up-accounts)
-* [Template Repositories](https://github.com/KatyISD/ghclassroom/wiki/Template-Repositories)
+<h3 class="Box-title d-flex flex-items-center">Menu</h3>
