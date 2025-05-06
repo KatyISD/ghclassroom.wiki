@@ -16,5 +16,5 @@ Retention is how many days the container will stay asleep before it's reclaimed.
 
 Students can also [view their Codespaces](https://github.com/codespaces) online and remove the one's they're finished with. Or, let the retention periods expire and GitHub will take care of it for them. 
 
-> [!WARNING]
+> [!CAUTION]
 > Code isn't 100% safe until it's committed and pushed back to their repository. If the code is only in a Codespace and that Codespace gets reclaimed the student will lose their code. 
