@@ -3,7 +3,7 @@ We're CS nerds. We can make this better.
 I forked the 3 main grading scripts; input / output, Java, and reporting; to make this work. The downside is you can no longer use the built in fields to create tests when you make an assignment. You'll have to create a YAML file in the source repository that's then copied along to the students' repositories. The advantage to that is you don't have to worry about creating tests more than once after the first year. 
 
 > [!NOTE]
-> I'm using the workflow file in the [Java Codespaces template](https://github.com/KatyISD/template-java-codespaces) from earlier as an example. You can see the whole file there. But, if you're using that template to shell your labs then most of what's below you won't need to worry about. 
+> I'm using the workflow file in the [Java Codespaces template](https://github.com/KatyISD/template-java-codespaces) from earlier as an example. You can see the [whole file](https://github.com/KatyISD/template-java-codespaces/blob/main/.github/workflows/classroom.yml) there. But, if you're using that template to shell your labs then most of what's below you won't need to worry about. 
 
 ## YAML?
 
@@ -155,3 +155,33 @@ Several of these overlap with the unit testing settings, so I'm not going to not
 | loose-ignore-blank-lines | Whether you want blank lines to matter in the comparison. |
 | loose-squash-spaces | If true any cases of more than one space will be compressed down to one before comparison. |
 | output-format | Just ignore this. It's not used anymore. |
+
+##### Reporting
+
+The last step is what sends the results back to GitHub classroom. 
+
+```yaml
+- name: Autograding Reporter
+  id: autograding-reporter
+  uses: compscirocks/autograding-grading-reporter@main
+  env:
+    UNIT-TEST-EXAMPLE_RESULTS: "${{steps.unit-test-example.outputs.result}}"
+    OUTPUT-TEST-EXAMPLE_RESULTS: "${{steps.output-test-example.outputs.result}}"
+   with:
+     runners: unit-test-example,output-test-example
+```
+
+| Field | |
+| --- | --- | 
+| env | Environment variables to look at for reporting. More on this in a bit. | 
+| runners | Comma separated list of the test ids. |
+
+**Environment Variables**
+
+The lines under `env` are the cludgyist things in this whole file. The reporting script is expecting to find information about each test in environment variables, so we have to tell it where it can be found.
+
+Remember that we used `unit-test-example` and `output-test-example` as the IDs for the two example tests. Under `env` you'll have each of those as a property, all caps, with `_RESULTS` at the end. On the right side of the colon you're passing the value into that variable. It will always be `"${{steps.test-id.outputs.result}}"` replacing `test-id` with the actual test id. 
+
+## The whole file
+
+You can see the entire thing in the [template repository](https://github.com/KatyISD/template-java-codespaces/blob/main/.github/workflows/classroom.yml). Didn't make sense to copy and paste it here.  
