@@ -12,5 +12,3 @@ _I've got a few others, but they're kind of a mess right now :)_
 > [!TIP]
 > I name all of my template repositories starting with `template-` to make them easy to find later. 
 
-## Using a template
-
