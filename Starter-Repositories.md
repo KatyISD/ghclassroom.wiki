@@ -41,3 +41,26 @@ Click on the create repository button and it'll make the repository and redirect
 
 ## Starting from a template
 
+From the template you want to use click on the green Use this template button and select Create a new repository.
+
+![image](https://github.com/user-attachments/assets/88ff5732-0b9b-450d-a24a-be6ee74d6320)
+
+That will take you to a similar screen to above with the template already selected. 
+
+## First step
+
+Putting this first because I tend for forget this step. Starter repositories need to be _template_ repositories to work. So your first step should be to click on the Settings tab for your new starter repository and check the box so it's a template repo.
+
+![image](https://github.com/user-attachments/assets/0614ce57-4c7a-47a3-9489-ea413edb92d4)
+
+It saves as soon as you click the checkbox. 
+
+## Building the lab
+
+Now it's time to build the lab using whatever method you like. I prefer to checkout the repository locally and work on it in VSCode. You can open it in Codespaces. Or you can edit files directly in GitHub, although that's probably better for very simple labs.
+
+To checkout click on the green Code button. Under the local tab there's a repository address with a copy icon next to it. Click on the copy icon and then head to whatever editor you like to clone the repository. Once you're done commit and push it back to GitHub. 
+
+![image](https://github.com/user-attachments/assets/2b31300c-0d57-4da7-90bd-60aa32c1f189)
+
+The same button also has a Codespaces tab if you prefer to stay totally online. 
