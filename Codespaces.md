@@ -41,7 +41,7 @@ To customize a dev container you'll edit the `.devcontainer/devcontainer.json` f
 
 This is the `devcontainer.json` file that we started with that loads the default Microsoft container with Java 21.
 
-``json
+```json
 {
 	"name": "Java",
 	"image": "mcr.microsoft.com/devcontainers/java:1-21-bullseye",
