@@ -1,6 +1,6 @@
 Starting from your classroom, click on the green Create assignment button.
 
-### Assignment Basics
+## Assignment Basics
 
 ![image](https://github.com/user-attachments/assets/07f5c8ee-a959-4003-9736-251079411081)
 
@@ -27,7 +27,7 @@ You can create group assignments where multiple students have access to the same
 
 ![image](https://github.com/user-attachments/assets/90f15fad-37ed-47b0-aa5f-592f458fd314)
 
-### Starter code and IDE
+## Starter code and IDE
 
 ![image](https://github.com/user-attachments/assets/de32b27a-e010-4875-810d-f7943ed00869)
 
@@ -49,7 +49,7 @@ You can select a default editor for your students here. Options are MS MakeCode 
 
 It really doesn't matter what you pick here, although I use Codespaces for APA. Even if you don't select Codespaces, if you have it enabled in your org they'll still be able to open the lab in Codespaces from GitHub. And since it's just a git repo, any IDE that understands git can clone the repo.
 
-### Autograding and feedback
+## Autograding and feedback
 
 ![image](https://github.com/user-attachments/assets/83851cd8-ba87-4163-930a-77accc495fe3)
 
@@ -72,13 +72,13 @@ For JUnit labs I name my test classes starting with `Test_` so I also add `Test_
 
 I always check this. It makes it easier to see what students do between submissions. 
 
-### Linking Students
+## Linking Students
 
 Once created, you'll have a link on top of the page. Copy and paste that for your students. When they follow it the starter code will copy to a new repository for them to work from.
 
 ![image](https://github.com/user-attachments/assets/83e3ca7d-2165-4702-9c9e-41fb26983e5e)
 
-### Repository spaghetti
+## Repository spaghetti
 
 Each assignment will have a starter repository even if you don't use your own. It'll be named based on the course name and assignment name. If you use a starter, that's another repository. Plus, each student will have their own repository. 
 
