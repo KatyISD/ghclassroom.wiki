@@ -16,3 +16,30 @@ You'll also need an organization for your classrooms. We do have a [Katy ISD](ht
 I'm going to bounce you to GitHub for their [instructions on how to create an organization](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/creating-a-new-organization-from-scratch).
 
 Once you have your organization you'll be able to upgrade it free to a GitHub Team account. 
+
+## Classrooms
+
+You'll need at least one classroom. I use one for each of my courses, but you could also do one for each class period. You'll just have to copy assignments between each and make sure you give each period the right invitation link. 
+
+Login to [GitHub Classroom](https://classroom.github.com) and you should see an empty list of classrooms with a button to create a new classroom. Click that. 
+
+First step will be to pick what organization the classroom will live in. There's also a button to create a new classroom if you haven't done that yet. 
+
+Give the classroom a name and click create classroom. 
+
+![image](https://github.com/user-attachments/assets/75430214-2d0c-47a0-80cd-412a04ba7f31)
+
+If there are multiple teachers sharing the classroom you can add them on the next step. They'll need to be invited to your organization if they're not already and follow a link to join the classroom.
+
+![image](https://github.com/user-attachments/assets/30aa17f9-e5c2-4707-8572-77f981f92cc9)
+
+If it's just you, you can skip this step. You can also go back and add them later if somebody new joins the crew. 
+
+### Student rosters
+
+Then you'll be prompted for your roster. Don't get too excited about the Canvas logo here. It's never worked with our Canvas instance. And it only copies student names and can't send grades back so I've never worried about it. 
+
+My normal workflow is to export student names from TAC and then upload them to GH Classroom. I'll also suffix the names with their class period like `- p2` for second period so I can filter them later.
+
+> [!NOTE]
+> If you upload a roster students will be prompted to pick their name from a list the first time they accept an assignment. If they skip that step, or they're not in your roster then you'll just see their GitHub username. And you'll have at least one click on the wrong name. Annoying, but a fixable problem. 
