@@ -1,4 +1,4 @@
-# GitHub Classroom Instructions
+# About GitHub Classroom
 
 ## What is git?
 
