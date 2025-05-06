@@ -184,4 +184,4 @@ Remember that we used `unit-test-example` and `output-test-example` as the IDs f
 
 ## The whole file
 
-You can see the entire thing in the [template repository](https://github.com/KatyISD/template-java-codespaces/blob/main/.github/workflows/classroom.yml). Didn't make sense to copy and paste it here.  
+You can see the entire thing in the [template repository](https://github.com/KatyISD/template-java-codespaces/blob/main/.github/workflows/classroom.yml). Didn't make sense to copy and paste it here. It is worth looking at though. Indention is really important in YAML. 
