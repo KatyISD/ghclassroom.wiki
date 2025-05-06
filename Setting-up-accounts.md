@@ -14,3 +14,5 @@ To verify accounts you will need to submit proof of teacher or student status. I
 You'll also need an organization for your classrooms. We do have a [Katy ISD](https://github.com/katyisd) organization that you can use. But my suggestion is to create your own, and possibly multiples for each course, to help keep things organized. As an example, our KVS organization has almost 5,700 repositories from one year with 80 students and 3 teachers. 
 
 I'm going to bounce you to GitHub for their [instructions on how to create an organization](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/creating-a-new-organization-from-scratch).
+
+Once you have your organization you'll be able to upgrade it free to a GitHub Team account. 
