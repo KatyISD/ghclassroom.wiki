@@ -36,6 +36,8 @@ on:
 
 This tells GitHub when to run the workflow. In this example it'll run any time something is pushed to either the `main` or `master` branch or when you run it manually. 
 
+No need to change this either. 
+
 ## Permissions
 
 ```yaml
@@ -46,3 +48,68 @@ permissions:
   issues: write
   pull-requests: write
 ```
+
+And, just leave this alone, too. It tells GitHub what the script has permission to do.
+
+## Jobs
+
+This is where we'll start tweaking a little. Actions can have multiple jobs, although this only has one. And each job can be multiple steps. 
+
+```yaml
+jobs:
+  run-autograding-tests:
+```
+
+The first two lines tell the workflow that we're listing jobs and the first one is called `run-autograding-tests`. You can't change that name. It's important for all the individual steps to work together. 
+
+#### Job settings
+
+The next two lines tell what type of machine to run on an tell it not to run if `github-classroom[bot]` is the account that pushed. These are indented 2 spaces under the job id.
+
+```yaml
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-classroom[bot]`
+```
+
+#### Steps
+
+There need to be at least 3 steps for this to work. The first checks out the code, any tests are run, and then the test results are reported. There may be more than 3 if you're running multiple tests. The template has 2 tests, so there are 4 steps.
+
+**Checkout**
+
+```yaml
+   steps:
+     - name: Checkout code
+       uses: actions/checkout@v4
+```
+
+The first step just checks out the repository to a working folder on the container where the code will run. 
+
+All of the following will be indented 2 spaces under the `steps:` element.
+
+**Unit Test**
+
+```yaml
+- name: Test- Unit Test
+  id: unit-test-example
+  uses: compscirocks/autograding-junit4@main
+  with: 
+    test-name: Test - Unit Test
+    test-class: Test_ClassName
+    lib-path: ./.lib
+    timeout: 5
+    max-score: 50
+```
+
+| Field | |
+| --- | --- |
+| name | Name of the test. It's displayed both to teachers and students |
+| id | Unique id for this test. Each test has to have one. I typically snake case these. |
+| uses | The action to run. In this case it's running the main branch of the `compscirocks/autograding-junit4` action. |
+| with | Heading for action settings |
+| test-name | Another place for the name. I don't think it has to match the other name, but I usually set it that way. |
+| test-class | The class where your JUnit 4 code lives. This will be built together with student code. |
+| lib-path | Path, relative to the repository, where the JUnit and Hamcrest JAR files live. That folder is used as part of the classpath when the code is run so you can add additional JAR files. |
+| timeout | Number of minutes before the code is considered a fail. If you need more accurate timing you can use the @timeout attribute on your unit test methods. |
+| max-score | Max number of points for this individual test | 
+| partial-credit | (Optional) Whether you want to give partial credit. Defaults to true. |
